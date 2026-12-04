@@ -13,7 +13,7 @@
 
 </p> 
 <p align="center">
-    <img width="570" src="https://files.catbox.moe/uovu2j.png" alt="">
+    <img width="370" src="https://files.catbox.moe/uovu2j.png" alt="">
 
 </p> 
 <p align="center"> 
