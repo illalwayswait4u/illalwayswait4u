@@ -13,7 +13,7 @@
 
 </p> 
 <p align="center">
-    <img width="270" src="https://static.wikia.nocookie.net/roblox-webseries/images/3/3a/Mattsky.jpg/revision/latest/scale-to-width-down/1000?cb=20260119122853" alt="">
+    <img width="570" src="https://static.wikia.nocookie.net/roblox-webseries/images/3/3a/Mattsky.jpg/revision/latest/scale-to-width-down/1000?cb=20260119122853" alt="">
 
 </p> 
 <p align="center"> 
